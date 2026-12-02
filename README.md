@@ -4,10 +4,8 @@
   ### Data Analyst | SQL • Python • Power BI • Excel
   *Transformando datos operativos y de negocio en decisiones estratégicas*
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](TU_ENLACE_DE_LINKEDIN)
+  [![LinkedIn][(https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](TU_ENLACE_DE_LINKEDIN)](https://www.linkedin.com/in/valentina-ordo%C3%B1ez-ospina/)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](TU_ENLACE_DE_GITHUB)
-
-  ![Profile views](https://komarev.com/ghpvc/?username=TU_USUARIO_GITHUB&color=7B2CBF&style=flat-square)
 
 </div>
 
