@@ -55,6 +55,8 @@ En mis repositorios fijos (*Pinned repositories*) puedes revisar el paso a paso 
 ## 📈 Estadísticas de GitHub:
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=valenordospi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=valenordospi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=valenordospi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br/>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=valenordospi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=valenordospi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
