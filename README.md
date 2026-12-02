@@ -4,8 +4,10 @@
   ### Data Analyst | SQL • Python • Power BI • Excel
   *Transformando datos operativos y de negocio en decisiones estratégicas*
 
-  [![LinkedIn][(https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](TU_ENLACE_DE_LINKEDIN)](https://www.linkedin.com/in/valentina-ordo%C3%B1ez-ospina/)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](TU_ENLACE_DE_GITHUB)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentina-ordo%C3%B1ez-ospina/)
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/valenordospi)
+
+  ![Profile views](https://komarev.com/ghpvc/?username=valenordospi&color=7B2CBF&style=flat-square)
 
 </div>
 
@@ -23,7 +25,6 @@ Analista de Datos en formación continua y transición profesional hacia **Data 
   * 📍 **Ubicación:** Bogotá, Colombia
 
 ---
-
 ## 🛠️ Lenguajes y herramientas:
 
 <p align="left">
@@ -43,8 +44,8 @@ Analista de Datos en formación continua y transición profesional hacia **Data 
 
 En mis repositorios fijos (*Pinned repositories*) puedes revisar el paso a paso de mis análisis, código, modelado y visualizaciones:
 
-* **Proyecto Final RappiPlus: De datos a decisiones de negocio** — Análisis integral orientado a métricas de negocio y recomendaciones estratégicas.
-* **Estrategia comercial de Andes Capital Real Estate** — Evaluación de desempeño y oportunidades comerciales basadas en datos.
+* **[Proyecto Final RappiPlus: De datos a decisiones de negocio](https://github.com/valenordospi/Proyecto-Final-RappiPlus-De-datos-a-decisiones-de-negocio)** — Análisis integral orientado a métricas de negocio y recomendaciones estratégicas.
+* **[Estrategia comercial de Andes Capital Real Estate](https://github.com/valenordospi/andes-capital-inmobiliaria)** — Evaluación de desempeño y oportunidades comerciales basadas en datos.
 * **Dashboard de desempeño comercial** — Seguimiento de indicadores y visualización interactiva en Power BI.
 * **Análisis de Embudo de Conversión y Retención por Cohortes** — Estudio de comportamiento de usuarios y retención con Python, SQL y visualización de datos.
 * **Evaluación de Tráfico Urbano y PIB en Latinoamérica** — Análisis comparativo y exploratorio de indicadores urbanos y macroeconómicos.
@@ -54,6 +55,6 @@ En mis repositorios fijos (*Pinned repositories*) puedes revisar el paso a paso 
 ## 📈 Estadísticas de GitHub:
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=valenordospi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=valenordospi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
